@@ -1,0 +1,97 @@
+{
+  "categories": [
+    {
+      "name": "Health & Fitness",
+      "subcategories": [
+        "Supplements & Nutrition",
+        "Gym & Membership",
+        "Medical & Pharmacy",
+        "Mental Health",
+        "Sports Equipment",
+        "Doctor Visit"
+      ]
+    },
+    {
+      "name": "Transport",
+      "subcategories": [
+        "Gas & Fuel",
+        "Public Transit",
+        "Uber & Taxi",
+        "Car Maintenance",
+        "Parking",
+        "Flight & Travel"
+      ]
+    },
+    {
+      "name": "Groceries",
+      "subcategories": [
+        "Fruits & Vegetables",
+        "Dairy & Eggs",
+        "Meat & Seafood",
+        "Snacks & Beverages",
+        "Household Supplies",
+        "Frozen & Packaged Food"
+      ]
+    },
+    {
+      "name": "Food & Dining",
+      "subcategories": [
+        "Restaurants",
+        "Fast Food",
+        "Coffee & Cafes",
+        "Food Delivery",
+        "Bars & Nightlife"
+      ]
+    },
+    {
+      "name": "Utilities & Bills",
+      "subcategories": [
+        "Electricity",
+        "Internet & Phone",
+        "Water & Gas",
+        "Rent & Mortgage",
+        "Insurance",
+        "Subscriptions"
+      ]
+    },
+    {
+      "name": "Shopping",
+      "subcategories": [
+        "Clothing & Apparel",
+        "Electronics",
+        "Home & Furniture",
+        "Personal Care",
+        "Books & Stationery",
+        "Gifts"
+      ]
+    },
+    {
+      "name": "Education",
+      "subcategories": [
+        "Courses & Certifications",
+        "Books & Materials",
+        "Tuition & Fees",
+        "Software & Tools"
+      ]
+    },
+    {
+      "name": "Entertainment",
+      "subcategories": [
+        "Movies & Shows",
+        "Gaming",
+        "Sports Events",
+        "Music & Concerts",
+        "Hobbies"
+      ]
+    },
+    {
+      "name": "Others",
+      "subcategories": [
+        "Miscellaneous",
+        "Charity & Donations",
+        "Fees & Charges",
+        "Cash Withdrawal"
+      ]
+    }
+  ]
+}
